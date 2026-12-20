@@ -5,10 +5,34 @@
   <id>https://shannonmyang.github.io/</id>
   <link href="https://shannonmyang.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://shannonmyang.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-11-28T04:00:00.000Z</updated>
+  <updated>2026-12-10T04:00:00.000Z</updated>
   <generator uri="https://github.com/ShannonMYang/ShannonMYang.github.io">tuhe-shop</generator>
   <author><name>ShannonMYang</name></author>
   <rights>© 2018–2026 ShannonMYang</rights>
+  <entry>
+    <title>2026年度总结</title>
+    <link href="https://shannonmyang.github.io/post/post-2026-12-10-0v27/"/>
+    <id>https://shannonmyang.github.io/post/post-2026-12-10-0v27/</id>
+    <published>2026-12-10T04:00:00.000Z</published>
+    <updated>2026-12-10T04:00:00.000Z</updated>
+    <author><name>ShannonMYang</name></author>
+    <category term="总结"/>
+    <summary type="html">提笔于2026年12月10日，完稿于2026年12月25日 看着即将到期的房租，总有种自己刚到大湾区的错觉。然而，实际已然来到这里一年了。时间过得可真快，按照惯例，又到了年度总结的时候。 AI 这一年里，讨论最多的，研究最多的，使用最多的，看到信息最多的，无疑是AI大模型。 2026年初时，自己猛然意识到作为AI使用者提问的重要性，于是开始阅读 『邓小平时代…</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;提笔&lt;/strong&gt;于&lt;code&gt;2026年12月10日&lt;/code&gt;，&lt;strong&gt;完稿&lt;/strong&gt;于&lt;code&gt;2026年12月25日&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;看着即将到期的房租，总有种自己刚到大湾区的错觉。然而，实际已然来到这里一年了。时间过得可真快，按照惯例，又到了&lt;strong&gt;年度总结&lt;/strong&gt;的时候。&lt;/p&gt;
+&lt;h2 id=&quot;ai&quot; class=&quot;prose-h prose-h2&quot;&gt;&lt;a class=&quot;h-anchor&quot; href=&quot;#ai&quot; aria-hidden=&quot;true&quot; tabindex=&quot;-1&quot;&gt;#&lt;/a&gt;AI&lt;/h2&gt;&lt;p&gt;这一年里，讨论最多的，研究最多的，使用最多的，看到信息最多的，无疑是AI大模型。&lt;/p&gt;
+&lt;p&gt;2026年初时，自己猛然意识到作为AI使用者提问的重要性，于是开始阅读 &lt;strong&gt;『邓小平时代』&lt;/strong&gt;，期待着从中能读到什么可用的灵感。&lt;/p&gt;
+&lt;p&gt;后来这一年的日子里，看到诸多AI大拿分享的思考与心得。概括下来，似乎都是在强调 &lt;strong&gt;「框架」&lt;/strong&gt; 这个东西。当然，这个概念是我高度抽象出来的代指名词。大佬们的文章和视频，表达得会更具体些。&lt;/p&gt;
+&lt;p&gt;我个人比较中肯的是一个推特上的大佬所发的推文：&lt;code&gt;「you can outsource your thinking, but you cannot outsource your understanding.」&lt;/code&gt; 理解属于系统型、框架型的东西，AI的理解，他人的理解，终究是外物，而不是你自己的内化，无法形成你的理解、你的认知。所以，你可以让AI替你思考，但无法让AI替你理解。&lt;/p&gt;
+&lt;p&gt;我们常说认知，其实说的就是对于世间万物的理解力。之前看到一个视频说，&lt;code&gt;「不是因为学习好所以理解能力强，而是因为理解能力强所以学习好。」&lt;/code&gt;排除挑灯夜战的奋斗党，在触摸到天赋这个门槛之前，其实就是拼的理解力。理解力又是什么呢？我觉得更多的是，见的是否足够多。这也是挑灯夜战的奋斗党能鏖战到最后的成因之一。&lt;/p&gt;
+&lt;p&gt;类似的，之前有一位教算法的大佬讲，&lt;code&gt;「不是说这个算法多难，而是你没见过，所以你没思路。见得多了，你自然就会有自己的思路。」&lt;/code&gt; 对应到曾经很火的某位泡妹纸的江湖前辈的讲话就是，&lt;code&gt;「只有见过接触过足够多的妹纸，你才知道如何撩。」&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;所以，也只能在越来越多的用AI的路上，摸索出一点感悟，然后继续摸着石头过河。新兴事物，没人知道未来会怎样，包括它的造物主。&lt;/p&gt;
+&lt;h2 id=&quot;工作&quot; class=&quot;prose-h prose-h2&quot;&gt;&lt;a class=&quot;h-anchor&quot; href=&quot;#工作&quot; aria-hidden=&quot;true&quot; tabindex=&quot;-1&quot;&gt;#&lt;/a&gt;工作&lt;/h2&gt;&lt;p&gt;这一年，最明显的变化是，专注点更为集中。就像教员在那个年代常讲的&lt;code&gt;「集中优势兵力」&lt;/code&gt;。这一年主要精力就是投入在做SDK上，没错，就是程序化广告。而移动端SDK恰好是其中的一环。&lt;/p&gt;
+&lt;p&gt;比起过往散在不同的iOS纵深技术线上，现在反而是更为集中。&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>方向正确，效益翻倍</title>
     <link href="https://shannonmyang.github.io/post/post-2026-11-28-4wqg/"/>
@@ -2820,97 +2844,6 @@ Adding a new Swift file and a Brigde header:&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&quot;当解决完所有错误后即可成功运行跳转页面&quot; class=&quot;prose-h prose-h3&quot;&gt;&lt;a class=&quot;h-anchor&quot; href=&quot;#当解决完所有错误后即可成功运行跳转页面&quot; aria-hidden=&quot;true&quot; tabindex=&quot;-1&quot;&gt;#&lt;/a&gt;当解决完所有错误后，即可成功运行、跳转页面&lt;/h3&gt;&lt;p&gt;&lt;img class=&quot;prose-img&quot; src=&quot;/post-images/issues/gh-22-11.png&quot; alt=&quot;成功后的截图1&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; referrerpolicy=&quot;no-referrer&quot;&gt;
 &lt;img class=&quot;prose-img&quot; src=&quot;/post-images/issues/gh-22-12.png&quot; alt=&quot;成功后的截图2&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; referrerpolicy=&quot;no-referrer&quot;&gt;&lt;/p&gt;
-</content>
-  </entry>
-  <entry>
-    <title>React Native 报错 undefined is not an object (evaluating 'this.props.navigation.navigate')</title>
-    <link href="https://shannonmyang.github.io/note/gh-21/"/>
-    <id>https://shannonmyang.github.io/note/gh-21/</id>
-    <published>2021-05-12T02:16:19.000Z</published>
-    <updated>2021-05-12T02:19:05.000Z</updated>
-    <author><name>ShannonMYang</name></author>
-    <category term="React Native"/>
-    <category term="基础知识"/>
-    <category term="错误解决"/>
-    <summary type="html">如图所示，需求是点击全部应用图标，跳转到新的页面（组件封装的）。而此时，全部应用是由组件封装而成的，全部应用那一行也是一个组件。现在问题是，点击时，无法获取到 navigation 而报错。 ------ 原因： 原因是在一个页面组件中调用了另一个组件，而跳转动作在被调用组件中定义。则会出现当前呈现页面的 this 与跳转动作发生的 this 不一致，导致跳转动作不能被调用。 解决办法： 在当前呈…</summary>
-    <content type="html">&lt;p&gt;&lt;img class=&quot;prose-img&quot; src=&quot;/post-images/issues/gh-21-1.png&quot; alt=&quot;iPhone 模拟器截图&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; referrerpolicy=&quot;no-referrer&quot;&gt;&lt;br/&gt;&lt;/p&gt;
-&lt;p&gt;如图所示，需求是点击全部应用图标，跳转到新的页面（组件封装的）。而此时，全部应用是由组件封装而成的，全部应用那一行也是一个组件。现在问题是，点击时，无法获取到 &lt;code&gt;navigation&lt;/code&gt; 而报错。&lt;/p&gt;
-&lt;hr&gt;
-&lt;h4 id=&quot;原因&quot; class=&quot;prose-h prose-h4&quot;&gt;&lt;a class=&quot;h-anchor&quot; href=&quot;#原因&quot; aria-hidden=&quot;true&quot; tabindex=&quot;-1&quot;&gt;#&lt;/a&gt;原因：&lt;/h4&gt;&lt;p&gt;原因是在一个页面组件中调用了另一个组件，而跳转动作在被调用组件中定义。则会出现当前呈现页面的 this 与跳转动作发生的 this 不一致，导致跳转动作不能被调用。&lt;/p&gt;
-&lt;h4 id=&quot;解决办法&quot; class=&quot;prose-h prose-h4&quot;&gt;&lt;a class=&quot;h-anchor&quot; href=&quot;#解决办法&quot; aria-hidden=&quot;true&quot; tabindex=&quot;-1&quot;&gt;#&lt;/a&gt;解决办法：&lt;/h4&gt;&lt;p&gt;在当前呈现页面传入 navigation&lt;/p&gt;
-&lt;figure class=&quot;code-block&quot;&gt;&lt;figcaption class=&quot;code-block__bar&quot;&gt;&lt;span class=&quot;code-block__lang&quot;&gt;JavaScript&lt;/span&gt;&lt;button class=&quot;code-block__copy&quot; type=&quot;button&quot; data-copy-code&gt;复制&lt;/button&gt;&lt;/figcaption&gt;&lt;pre class=&quot;code-block__pre&quot; tabindex=&quot;0&quot;&gt;&lt;code class=&quot;hljs&quot;&gt;&lt;span class=&quot;hljs-comment&quot;&gt;// home.js&lt;/span&gt;
-&lt;span class=&quot;hljs-keyword&quot;&gt;export&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;default&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;hljs-title class_&quot;&gt;home&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;extends&lt;/span&gt; &lt;span class=&quot;hljs-title class_ inherited__&quot;&gt;Component&lt;/span&gt; {
-    &lt;span class=&quot;hljs-title function_&quot;&gt;render&lt;/span&gt;(&lt;span class=&quot;hljs-params&quot;&gt;&lt;/span&gt;) {
-        &lt;span class=&quot;hljs-keyword&quot;&gt;const&lt;/span&gt; backgroundStyle = {
-            &lt;span class=&quot;hljs-attr&quot;&gt;backgroundColor&lt;/span&gt;: &lt;span class=&quot;hljs-title class_&quot;&gt;Colors&lt;/span&gt;.&lt;span class=&quot;hljs-property&quot;&gt;lighter&lt;/span&gt;,
-        };
-        &lt;span class=&quot;hljs-keyword&quot;&gt;return&lt;/span&gt; (
-            &lt;span class=&quot;language-xml&quot;&gt;&lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;SafeAreaView&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{backgroundStyle}&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;StatusBar&lt;/span&gt; /&amp;gt;&lt;/span&gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;ScrollView&lt;/span&gt;
-                    &lt;span class=&quot;hljs-attr&quot;&gt;contentInsetAdjustmentBehavior&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;quot;automatic&amp;quot;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-attr&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{backgroundStyle}&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                    {/* &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;Header&lt;/span&gt; /&amp;gt;&lt;/span&gt; */}
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt;
-                        &lt;span class=&quot;hljs-attr&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{{&lt;/span&gt;
-                            &lt;span class=&quot;hljs-attr&quot;&gt;backgroundColor:&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;Colors.white&lt;/span&gt;,
-                        }}&amp;gt;&lt;/span&gt;
-                        &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;TopHeader&lt;/span&gt; /&amp;gt;&lt;/span&gt;
-                        {/**
-                         * 这时候报错： undefined is not an object (evaluating &amp;#x27;this.props.navigation.navigate&amp;#x27;)
-                         * 
-                         * 原因是在一个页面组件中调用了另一个组件，而跳转动作在被调用组件中定义。
-                         * 则会出现当前呈现页面的 this 与跳转动作发生的 this 不一致，导致跳转动作不能被调用。
-                         * 
-                         * 解决办法：在当前呈现页面传入 navigation
-                         * 
-                         */}
-                        &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppSet&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;navigation&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{this.props.navigation}/&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                        &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;CardFunc&lt;/span&gt; /&amp;gt;&lt;/span&gt;
-                        &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;ScrollImage&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgData&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{DATA}/&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                        &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;NewList&lt;/span&gt; /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;/&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;/&lt;span class=&quot;hljs-name&quot;&gt;ScrollView&lt;/span&gt;&amp;gt;&lt;/span&gt;
-            &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;/&lt;span class=&quot;hljs-name&quot;&gt;SafeAreaView&lt;/span&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
-        );
-    }
-};
-&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;&lt;figure class=&quot;code-block&quot;&gt;&lt;figcaption class=&quot;code-block__bar&quot;&gt;&lt;span class=&quot;code-block__lang&quot;&gt;JavaScript&lt;/span&gt;&lt;button class=&quot;code-block__copy&quot; type=&quot;button&quot; data-copy-code&gt;复制&lt;/button&gt;&lt;/figcaption&gt;&lt;pre class=&quot;code-block__pre&quot; tabindex=&quot;0&quot;&gt;&lt;code class=&quot;hljs&quot;&gt;&lt;span class=&quot;hljs-comment&quot;&gt;// appSet.js&lt;/span&gt;
-&lt;span class=&quot;hljs-keyword&quot;&gt;export&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;default&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;hljs-title class_&quot;&gt;appSet&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;extends&lt;/span&gt; &lt;span class=&quot;hljs-title class_ inherited__&quot;&gt;Component&lt;/span&gt; {
-    &lt;span class=&quot;hljs-comment&quot;&gt;// 构造&lt;/span&gt;
-    &lt;span class=&quot;hljs-title function_&quot;&gt;constructor&lt;/span&gt;(&lt;span class=&quot;hljs-params&quot;&gt;props&lt;/span&gt;) {
-        &lt;span class=&quot;hljs-variable language_&quot;&gt;super&lt;/span&gt;(props);
-    }
-    
-    &lt;span class=&quot;hljs-title function_&quot;&gt;render&lt;/span&gt;(&lt;span class=&quot;hljs-params&quot;&gt;&lt;/span&gt;) {
-        &lt;span class=&quot;hljs-keyword&quot;&gt;const&lt;/span&gt; imgNeedSource = &lt;span class=&quot;hljs-built_in&quot;&gt;require&lt;/span&gt;(&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;../../assets/images/home/trade.png&amp;#x27;&lt;/span&gt;);
-        &lt;span class=&quot;hljs-keyword&quot;&gt;return&lt;/span&gt; (
-            &lt;span class=&quot;language-xml&quot;&gt;&lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{styles.container}&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{styles.firstBoxStyle}&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;学校介绍&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;notice&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;icon_addCourse_remove.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;校内公告&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;notice&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;icon_detail_trade.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;课外动态&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;notice&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;icon_news_campuscard.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;学生食谱&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;notice&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;icon_detail_school.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;/&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{styles.secondBoxStyle}&lt;/span&gt;&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;活动报名&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;home&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;qrcode_success.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;任课教师&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;home&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;icon_head.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;nameStr&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;信息采集&amp;#x27;&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;imgSource&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{require(&lt;/span&gt;&amp;#x27;&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;..&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;assets&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;images&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;home&lt;/span&gt;/&lt;span class=&quot;hljs-attr&quot;&gt;home_icon_other.png&lt;/span&gt;&amp;#x27;)} /&amp;gt;&lt;/span&gt;
-                    &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;&lt;span class=&quot;hljs-name&quot;&gt;AppIcon&lt;/span&gt; &lt;span class=&quot;hljs-attr&quot;&gt;onPress&lt;/span&gt;=&lt;span class=&quot;hljs-string&quot;&gt;{()&lt;/span&gt;=&amp;gt;&lt;/span&gt;this.pushOtherPage()} nameStr=&amp;#x27;全部应用&amp;#x27; imgSource={require(&amp;#x27;../../assets/images/home/home_icon_more.png&amp;#x27;)} /&amp;gt;
-                &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;/&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt;&amp;gt;&lt;/span&gt;
-            &lt;span class=&quot;hljs-tag&quot;&gt;&amp;lt;/&lt;span class=&quot;hljs-name&quot;&gt;View&lt;/span&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
-        );
-    }
-
-    &lt;span class=&quot;hljs-title function_&quot;&gt;pushOtherPage&lt;/span&gt;(&lt;span class=&quot;hljs-params&quot;&gt;&lt;/span&gt;) {
-        &lt;span class=&quot;hljs-variable language_&quot;&gt;this&lt;/span&gt;.&lt;span class=&quot;hljs-property&quot;&gt;props&lt;/span&gt;.&lt;span class=&quot;hljs-property&quot;&gt;navigation&lt;/span&gt;.&lt;span class=&quot;hljs-title function_&quot;&gt;navigate&lt;/span&gt;(&lt;span class=&quot;hljs-string&quot;&gt;&amp;#x27;AppDetailList&amp;#x27;&lt;/span&gt;);
-        &lt;span class=&quot;hljs-comment&quot;&gt;// this.props.navigation.navigate(&amp;#x27;AppDetailList&amp;#x27;, {&lt;/span&gt;
-        &lt;span class=&quot;hljs-comment&quot;&gt;//     // 父子页面跳转传递的参数&lt;/span&gt;
-        &lt;span class=&quot;hljs-comment&quot;&gt;// });&lt;/span&gt;
-    }
-};
-&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;&lt;hr&gt;
-&lt;p&gt;&lt;a href=&quot;https://blog.csdn.net/hhoo3344521/article/details/89094756&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;ext-link&quot;&gt;参考链接&lt;/a&gt;&lt;/p&gt;
 </content>
   </entry>
 </feed>
