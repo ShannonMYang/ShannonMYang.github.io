@@ -143,7 +143,7 @@ function hero(site, stats) {
     <div class="hero__intro">
       <p class="hero__eyebrow"><span class="hero__dot"></span>${escapeHtml(site.hero?.eyebrow || '')}</p>
       <h1 class="hero__title" id="hero-title">${escapeHtml(site.wordmark || site.title)}<span class="hero__period">。</span></h1>
-      <p class="hero__desc">${escapeHtml(site.hero?.description || site.description)}</p>
+      <p class="hero__desc">${String(site.hero?.description || site.description).split('\n').map((line) => escapeHtml(line)).join('<br>')}</p>
       <div class="hero__stats" aria-label="站点统计">
         <span class="hero__stat"><strong>${stats.posts + stats.notes}</strong><em>篇内容</em></span>
         <span class="hero__stat"><strong>${stats.tags}</strong><em>个标签</em></span>
@@ -539,7 +539,7 @@ export function aboutPage({ site, content, page, html }) {
   <section class="page-head page-head--about">
     <p class="section-eyebrow">ABOUT · 关于</p>
     <h1 class="page-title">关于这间小店<span class="page-title__count">${content.stats.posts + content.stats.notes}</span></h1>
-    <p class="page-desc">${escapeHtml(site.hero?.description || site.description)}</p>
+    <p class="page-desc">${String(site.hero?.description || site.description).split('\n').map((line) => escapeHtml(line)).join('<br>')}</p>
   </section>
   <div class="about">
     <aside class="about__card">
